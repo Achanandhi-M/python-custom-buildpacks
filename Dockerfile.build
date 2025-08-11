@@ -1,5 +1,4 @@
 # Define the base image
-
 FROM cgr.dev/chainguard/wolfi-base 
 
 # Install packages that we want to make available at build time
