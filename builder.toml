@@ -1,0 +1,22 @@
+[[buildpacks]]
+id = "python-buildpack"
+version = "0.0.2"
+uri = "./python-buildpack"
+
+[[order]]
+[[order.group]]
+id = "python-buildpack"
+version = "0.0.2"
+
+[stack]
+id = "wolfi.stack"
+build-image = "my-wolfi-python-build:latest"
+run-image = "my-wolfi-python-run:latest"
+
+[[targets]]
+arch = "arm64"
+os = "linux"
+
+[[targets]]
+  os="linux"
+  arch="amd64"
